@@ -11,6 +11,7 @@
   - XenoTranslator
   - AnimalTranslator
   - NewKinPidginTranslator
+  - YowKriolTranslator # Vagrant - probably can be partialed
 
 - type: latheRecipePack
   id: TranslatorImplanters
@@ -24,3 +25,4 @@
   - MofficTranslatorImplanter
   - ChevalTranslatorImplanter
   - NewKinPidginTranslatorImplanter
+  - YowKriolTranslatorImplanter # Vagrant - probably can be partialed

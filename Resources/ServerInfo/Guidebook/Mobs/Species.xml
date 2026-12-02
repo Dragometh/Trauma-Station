@@ -18,6 +18,7 @@
   </Box>
   <Box>
     <GuideEntityEmbed Entity="AppearanceIPC" Caption="IPC"/>
-  <GuideEntityEmbed Entity="MobDecapoid" Caption="Decapoid"/>
+    <GuideEntityEmbed Entity="MobYowie" Caption="Yowie"/>
+    <GuideEntityEmbed Entity="MobDecapoid" Caption="Decapoid"/>
   </Box>
 </Document>

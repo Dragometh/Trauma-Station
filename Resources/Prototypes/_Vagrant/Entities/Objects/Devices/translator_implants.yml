@@ -1,0 +1,11 @@
+# SPDX-License-Identifier: AGPL-3.0-or-later
+
+- type: entity
+  parent: BaseSubdermalImplant
+  id: YowKriolTranslatorImplant
+  name: Yow Kriol translator implant
+  description: An implant giving the ability to understand and speak Yow Kriol.
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: KnowledgeGrantOnWear
+    skills: LanguageYowKriol

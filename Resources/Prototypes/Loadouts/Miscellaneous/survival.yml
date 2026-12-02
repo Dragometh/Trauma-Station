@@ -15,6 +15,7 @@
     # <Trauma>
     - Gingerbread
     # </Trauma>
+    - Yowie # Vagrant re-add - probably can be partialed
     - Arachnid
     - Diona
     - Dwarf

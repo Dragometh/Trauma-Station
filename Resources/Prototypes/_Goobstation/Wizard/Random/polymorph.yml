@@ -72,6 +72,7 @@
     MobVoxRandom: 1
     MobDwarfRandom: 1
     MobBananaMen: 1
+    MobYowieRandom: 1 # Vagrant - probably can be partialed
     MobIPCRandom: 1
     MobAbductor: 0.1
     MobShadowling: 0.01

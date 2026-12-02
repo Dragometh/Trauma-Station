@@ -1,0 +1,9 @@
+# SPDX-License-Identifier: AGPL-3.0-or-later
+
+- type: entity
+  id: YowKriolTranslatorImplanter
+  parent: [ BaseTranslatorImplanter ]
+  suffix: Yow Kriol
+  components:
+  - type: Implanter
+    implant: YowKriolTranslatorImplant

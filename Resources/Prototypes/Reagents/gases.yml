@@ -16,7 +16,7 @@
       - !type:Oxygenate
         conditions:
         - !type:MetabolizerTypeCondition
-          type: [ Human, Animal, Rat, Plant, Arachnid, Cybernetic ] # Trauma - added Cybernetic
+          type: [ Human, Animal, Rat, Plant, Arachnid, Cybernetic, Yowie ] # Trauma - added Cybernetic | Vagrant - added Yowie(from Goob)
       # Convert Oxygen into CO2.
       - !type:ModifyLungGas
         conditions:
@@ -57,7 +57,7 @@
       - !type:Oxygenate
         conditions:
         - !type:MetabolizerTypeCondition
-          type: [ Human, Animal, Rat, Plant, Arachnid, Moth, Cybernetic ] # Goob - add Cybernetic
+          type: [ Human, Animal, Rat, Plant, Arachnid, Moth, Cybernetic, Yowie ] # Goob - add Cybernetic, Yowie
       # Convert Oxygen into CO2.
       - !type:ModifyLungGas
         conditions:

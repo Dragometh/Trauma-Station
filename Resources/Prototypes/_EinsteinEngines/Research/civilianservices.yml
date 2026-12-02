@@ -19,6 +19,7 @@
   - MofficTranslator
   - ChevalTranslatorImplanter
   - NewKinPidginTranslator
+  - YowKriolTranslator # Vagrant - probably can be partialed
   position: -3, 4
   technologyPrerequisites:
   - AdvancedEntertainment
@@ -43,6 +44,7 @@
   - NewKinPidginTranslatorImplanter
   - AnimalTranslator
   - XenoTranslator
+  - YowKriolTranslatorImplanter # Vagrant - probably can be partialed
   position: -3, 5
   technologyPrerequisites:
   - BasicTranslation
